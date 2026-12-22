@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <title>Política de Privacidade</title>
+</head>
+<body>
+  <h1>Política de Privacidade</h1>
+  <p>Vintage Vans Backups é um serviço interno de cópias de segurança.</p>
+
+  <h2>Utilização do Google Drive</h2>
+  <p>A integração destina-se exclusivamente à criação,
+  armazenamento, verificação e gestão dos ficheiros de backup
+  autorizados pelo utilizador, utilizando o âmbito drive.file.</p>
+
+  <h2>Proteção dos dados</h2>
+  <p>O sistema foi concebido para guardar cópias encriptadas,
+  com acesso limitado aos responsáveis autorizados.
+  Os dados não são vendidos nem utilizados para publicidade.</p>
+
+  <h2>Revogação de acesso</h2>
+  <p>O utilizador pode revogar a autorização nas definições
+  de segurança da sua conta Google e gerir os ficheiros
+  diretamente no Google Drive.</p>
+
+  <h2>Contacto</h2>
+  <p>partsvwporsche@gmail.com</p>
+  <a href="index.html">Página inicial</a>
+</body>
+</html>
